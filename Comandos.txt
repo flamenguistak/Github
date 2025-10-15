@@ -1,0 +1,50 @@
+git init
+   Iniciar novo projeto com git
+
+git add
+    Adiciona os arquivos que estão prontos para serem commitados
+
+git commit -m "Mensagem"
+    Commmit os arquivos no histórico
+
+git log
+    Mostra os ultimos commit, log de alteração
+
+git status
+    Como está o estado das ramificações
+
+git diff
+    Mostra o que foi alterado, o que tem de alteração na ramificação
+
+git merge 
+    merge de ramificações, mescla ramificações
+
+git branch
+    Mostra o branch atual
+
+git checkout -b "nome da branch"
+    cria uma nova branch a partir do histórico da branch atual
+
+git checkout "Nome da branch"
+    Muda para essa branch
+
+git remote add "nome" "url"
+    Adiciona um novo repositório remoto
+
+git push "nome" "nome da branch"
+    envia as alterações locais para o repositório remoto, para cada branch
+
+git pull "nome" "nome da branch"
+    Pega as alterações do repositório remoto para o computador
+
+git fetch
+    Atualiza o novo histórico local de acordo com o que está salvo no repositório remoto
+    Sincroniza o local com o remoto
+
+
+
+
+
+
+
+
