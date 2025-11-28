@@ -28,3 +28,5 @@ git merge nova_branch para mesclar o conteúdo de um repositório para outro ( v
 
 git config user.email "email" para criar e-mail para um projeto --global para configurar como padrão para todos os projetos
 git config user.name "Nome " para criar o nome de um projeto --global para configurar como padrão para todos os projetos
+
+git remote add origin git@github-pessoal:seu-usuario/novo-projeto.git para adicionar um repositório via SSH
