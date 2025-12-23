@@ -30,3 +30,5 @@ git config user.email "email" para criar e-mail para um projeto --global para co
 git config user.name "Nome " para criar o nome de um projeto --global para configurar como padrão para todos os projetos
 
 git remote add origin git@github-pessoal:seu-usuario/novo-projeto.git para adicionar um repositório via SSH
+
+git remote set-url origin O_LINK_COPIADO_DO_SITE para alterar repositorio para uso ssh
